@@ -1,0 +1,4 @@
+# Install a CUDA build of torch first (see README).
+torch
+matplotlib
+pandas

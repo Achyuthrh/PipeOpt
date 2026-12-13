@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Editor, swap and backup files
+*.swp
+*.swo
+*.swn
+*~
+*.bak
+*.tmp
+.vscode/
+.idea/
+
+# OS and machine-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+*.log
+
+# New local benchmark runs
+results/local/
+
+# Archives and model weights
+*.zip
+*.pt
+*.pth
